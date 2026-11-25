@@ -15,8 +15,10 @@ dict_sub_breeds = dictionary.values()  #nur die values (in diesem fall alle sub-
 #Benutzer Abfrage welche Rasse 
 breed = input("Welche Hundeart möchtest du sehen?")
 
-if breed in dictionary:
-    print("yes")
+
+
+
+#if breed in dictionary:
     #sub_breed = input("Hat der Hund eine Unterklasse? z.B: australian shepherd ")
 
     #if sub_breed 

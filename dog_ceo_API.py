@@ -8,7 +8,7 @@ from io import BytesIO
 import requests
 
 # ==============================================================================
-# AB HIER STARTET DIE GUI (Schnittstelle zwischen deinem Code und dem Fenster)
+#           GUI
 # ==============================================================================
 
 # Warteschlangen (Queues) für die Kommunikation zwischen deinem Code und der GUI
@@ -145,7 +145,7 @@ def run_my_own_code():
             print("Byebye")
 
 #====================================================================================================================================
-
+#wieder KI GUI
 class DogAppGUI:
     def __init__(self, root):
         self.root = root
